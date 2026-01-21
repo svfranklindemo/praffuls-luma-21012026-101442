@@ -1,16 +1,16 @@
 {
   "mappings": [
-    "/content/praffuls-luma-02-01-11-55/language-masters/en:/",
-    "/content/praffuls-luma-02-01-11-55/language-masters/en/:/",
-    "/content/praffuls-luma-02-01-11-55/language-masters/en/:/en/",
-    "/content/praffuls-luma-02-01-11-55/configuration:/.helix/config.json",
-    "/content/praffuls-luma-02-01-11-55/metadata:/metadata.json",
-    "/content/praffuls-luma-02-01-11-55/redirects:/redirects.json",
-    "/content/praffuls-luma-02-01-11-55/placeholders:/placeholders.json",
-    "/content/praffuls-luma-02-01-11-55/custom-events:/custom-events.json"
+    "/content/6970a711f747ebcf5da38dbc/language-masters/en:/",
+    "/content/6970a711f747ebcf5da38dbc/language-masters/en/:/",
+    "/content/6970a711f747ebcf5da38dbc/language-masters/en/:/en/",
+    "/content/6970a711f747ebcf5da38dbc/configuration:/.helix/config.json",
+    "/content/6970a711f747ebcf5da38dbc/metadata:/metadata.json",
+    "/content/6970a711f747ebcf5da38dbc/redirects:/redirects.json",
+    "/content/6970a711f747ebcf5da38dbc/placeholders:/placeholders.json",
+    "/content/6970a711f747ebcf5da38dbc/custom-events:/custom-events.json"
   ],
   "includes": [
-    "/content/praffuls-luma-02-01-11-55/",
-    "/content/dam/praffuls-luma-02-01-11-55/"
+    "/content/6970a711f747ebcf5da38dbc/",
+    "/content/dam/6970a711f747ebcf5da38dbc/"
   ]
 }
